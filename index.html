@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#060606">
+<meta name="description" content="Perfiles seleccionados por Closer Search para el equipo de cierre de AEDIA.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AEDIA · Perfiles de cierre</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+
+  :root{
+    --void:#060606;
+    --void-soft:#0F0F0F;
+    --void-card:#131313;
+    --line:#242220;
+    --gold:#C9A84C;
+    --gold-soft:#C9A96E;
+    --gold-dim:#8E763A;
+    --ink:#EDE7D8;
+    --ink-dim:#B4AC98;
+    --ink-faint:#807A6C;
+    --radius:6px;
+    --maxw:880px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--void);
+    color:var(--ink);
+    font-family:'DM Sans',sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Cormorant Garamond',serif;
+    color:var(--ink);
+    margin:0 0 .35em 0;
+    line-height:1.15;
+    font-weight:600;
+  }
+  .cinzel{font-family:'Cinzel',serif;}
+  a{color:var(--gold);}
+
+  .shell{display:flex; min-height:100vh;}
+  nav.sidebar{
+    width:256px; flex:0 0 256px;
+    background:var(--void-soft);
+    border-right:1px solid var(--line);
+    color:#C9C3B4;
+    position:sticky; top:0; height:100vh;
+    overflow-y:auto;
+    padding:32px 22px 40px;
+  }
+  .brandmark{display:flex; align-items:center; gap:12px; margin-bottom:6px;}
+  .brandmark svg{width:36px; height:36px; flex:0 0 auto;}
+  .brand-name{font-family:'Cinzel',serif; font-weight:600; font-size:.98rem; color:#fff; letter-spacing:.06em;}
+  .brand-name .search{color:var(--gold);}
+  .brand-tagline{
+    font-size:.65rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dim); margin:2px 0 6px 48px;
+  }
+  .brand-client{
+    font-size:.72rem; margin:0 0 24px 48px; color:var(--ink-faint);
+  }
+  .brand-client strong{color:var(--gold-soft);}
+  nav.sidebar .nav-group-label{
+    font-size:.66rem; text-transform:uppercase; letter-spacing:.12em;
+    color:var(--ink-faint); margin:22px 0 8px;
+  }
+  nav.sidebar a{
+    display:block; color:#B4AC98; text-decoration:none;
+    font-size:.87rem; padding:6px 0 6px 12px; border-left:2px solid transparent;
+    transition:.15s;
+  }
+  nav.sidebar a:hover{color:var(--gold-soft); border-left-color:var(--gold);}
+  nav.sidebar a.sourced{color:var(--ink); font-weight:700;}
+  nav.sidebar a.sourced:hover{color:var(--gold-soft);}
+  nav.sidebar .quicklinks{margin-top:28px; padding-top:18px; border-top:1px solid var(--line);}
+  nav.sidebar .quicklinks a{
+    background:rgba(201,168,76,.08); border-radius:4px; margin-bottom:6px;
+    padding:9px 10px 9px 12px; border-left:2px solid var(--gold); font-size:.81rem; color:var(--gold-soft);
+  }
+
+  main{flex:1; min-width:0;}
+
+  .topbar{
+    background:var(--void-card); color:var(--ink-dim);
+    padding:14px 44px; display:flex; gap:26px; flex-wrap:wrap;
+    align-items:center; font-size:.82rem;
+    border-bottom:1px solid var(--gold-dim);
+  }
+  .topbar strong{color:var(--gold); font-weight:600;}
+  .topbar .divider{width:1px; height:14px; background:var(--line);}
+
+  .hero{
+    padding:64px 44px 46px;
+    background:
+      radial-gradient(ellipse at 88% -10%, rgba(201,168,76,.10), transparent 55%),
+      var(--void);
+    border-bottom:1px solid var(--line);
+  }
+  .hero .eyebrow{
+    font-size:.72rem; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); font-weight:600; margin-bottom:16px;
+    display:flex; align-items:center; gap:10px;
+    font-family:'Cinzel',serif;
+  }
+  .hero h1{font-size:2.7rem; max-width:760px; font-weight:600; color:#fff;}
+  .hero .lede{max-width:660px; font-size:1.06rem; color:var(--ink-dim); margin-top:16px;}
+  .hero .promise{
+    margin-top:26px; padding:20px 24px; background:var(--void-card);
+    border-left:2px solid var(--gold); border-radius:0 6px 6px 0;
+    max-width:660px; font-family:'Cormorant Garamond',serif; font-size:1.25rem;
+    font-weight:600; font-style:italic; color:var(--gold-soft);
+  }
+
+  section{padding:52px 44px; max-width:var(--maxw); margin:0 auto; border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .section-tag{
+    font-size:.7rem; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dim); font-weight:600; margin-bottom:8px; font-family:'Cinzel',serif;
+  }
+  section h2{font-size:1.75rem; margin-bottom:.3em; color:#fff;}
+  section h3{font-size:1.18rem; margin-top:28px; color:var(--gold-soft); font-weight:600;}
+  section p{color:var(--ink-dim); max-width:70ch;}
+  .subnote{color:var(--ink-faint); font-size:.88rem;}
+
+  .seal-divider{
+    display:flex; align-items:center; gap:14px; margin:0 44px;
+    max-width:var(--maxw); margin-left:auto; margin-right:auto;
+  }
+  .seal-divider .line{flex:1; height:1px; background:linear-gradient(90deg,var(--line),transparent);}
+  .seal-divider .line.right{background:linear-gradient(90deg,transparent,var(--line));}
+  .seal-divider svg{width:22px; height:22px;}
+
+  .grid-2{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px;}
+  .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px;}
+  .card{
+    background:var(--void-card); border:1px solid var(--line);
+    border-radius:var(--radius); padding:18px 20px;
+  }
+  .card h4{font-size:1.02rem; margin-bottom:6px; color:var(--ink);}
+  .card p{margin:0; font-size:.9rem; color:var(--ink-dim);}
+  .pill{
+    display:inline-block; font-size:.68rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
+    padding:3px 10px; border-radius:2px; background:rgba(201,168,76,.1); color:var(--gold);
+    margin-bottom:8px; border:1px solid var(--gold-dim); font-family:'Cinzel',serif;
+  }
+
+  table{width:100%; border-collapse:collapse; margin-top:18px; font-size:.9rem; background:var(--void-card); border-radius:var(--radius); overflow:hidden;}
+  thead th{
+    background:#000; color:var(--gold); text-align:left; padding:11px 14px;
+    font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; font-weight:600; font-family:'Cinzel',serif;
+    border-bottom:1px solid var(--gold-dim);
+  }
+  tbody td{padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--ink-dim);}
+  tbody tr:last-child td{border-bottom:none;}
+  tbody tr:nth-child(even){background:rgba(255,255,255,.015);}
+  td.label{font-weight:600; color:var(--ink); white-space:nowrap;}
+
+  .phase{display:grid; grid-template-columns:44px 1fr; gap:18px; margin-top:22px;}
+  .phase .num{
+    width:44px; height:44px; border-radius:50%; background:#000; border:1px solid var(--gold-dim);
+    color:var(--gold); display:flex; align-items:center; justify-content:center;
+    font-family:'Cinzel',serif; font-weight:600; font-size:.98rem;
+  }
+  .phase .num.active{background:var(--gold); color:#060606; border-color:var(--gold);}
+  .phase-body{padding-bottom:8px; border-left:1px solid var(--line); padding-left:18px; margin-left:22px; margin-top:-40px; padding-top:44px;}
+  .phase-body h4{margin-bottom:4px; font-size:1.05rem; color:var(--ink);}
+  .phase-body .result{
+    margin-top:8px; font-size:.85rem; background:rgba(201,168,76,.08); color:var(--gold-soft);
+    padding:8px 12px; border-radius:4px; display:inline-block; border:1px solid var(--gold-dim);
+  }
+
+  details.acc{
+    background:var(--void-card); border:1px solid var(--line); border-radius:var(--radius);
+    margin-top:10px; overflow:hidden;
+  }
+  details.acc summary{
+    cursor:pointer; list-style:none; padding:14px 18px; font-weight:600; color:var(--ink);
+    display:flex; justify-content:space-between; align-items:center; font-size:.95rem;
+  }
+  details.acc summary::-webkit-details-marker{display:none;}
+  details.acc summary::after{content:'+'; font-family:'Cormorant Garamond',serif; font-size:1.4rem; color:var(--gold); flex:0 0 auto;}
+  details.acc[open] summary::after{content:'–';}
+  details.acc[open] summary{border-bottom:1px solid var(--line);}
+  details.acc .acc-body{padding:14px 18px 18px; font-size:.9rem; color:var(--ink-dim);}
+  details.acc .acc-body p{margin:.5em 0;}
+  details.acc .acc-body .say{
+    background:rgba(201,168,76,.06); border-left:2px solid var(--gold); padding:10px 14px;
+    border-radius:0 4px 4px 0; margin:8px 0; font-style:italic; color:var(--ink);
+  }
+
+  .paybox{background:#000; border:1px solid var(--gold-dim); border-radius:8px; padding:28px 30px; margin-top:22px;}
+  .paybox h3{color:var(--gold); margin-top:0; font-family:'Cinzel',serif; font-size:1.1rem; letter-spacing:.03em;}
+  .pay-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px;}
+  .pay-card{background:var(--void-card); border:1px solid var(--line); border-radius:6px; padding:16px;}
+  .pay-card .plan{font-weight:600; font-size:.9rem; color:var(--ink); margin-bottom:2px;}
+  .pay-card .amount{font-family:'Cormorant Garamond',serif; font-weight:700; color:var(--gold); font-size:1.15rem; margin-bottom:10px;}
+  .pay-card a.link{
+    display:block; word-break:break-all; font-size:.72rem; color:var(--ink-dim);
+    background:#000; padding:8px 10px; border-radius:4px; text-decoration:none; border:1px solid var(--line);
+  }
+  .pay-card a.link:hover{color:var(--gold-soft); border-color:var(--gold-dim);}
+
+  .dodont{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px;}
+  .dodont .box{border-radius:var(--radius); padding:16px 18px; border:1px solid var(--line);}
+  .dodont .do{background:rgba(201,168,76,.05);}
+  .dodont .dont{background:rgba(150,40,30,.08); border-color:#4A2A24;}
+  .dodont h4{margin-bottom:8px; font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; font-family:'Cinzel',serif;}
+  .dodont .do h4{color:var(--gold-soft);}
+  .dodont .dont h4{color:#D08370;}
+  .dodont ul{margin:0; padding-left:18px; font-size:.87rem; color:var(--ink-dim);}
+  .dodont li{margin-bottom:5px;}
+
+  .callout{
+    background:rgba(201,168,76,.07); border:1px solid var(--gold-dim); border-radius:var(--radius);
+    padding:16px 20px; margin-top:18px; font-size:.9rem; color:var(--ink-dim);
+  }
+  .callout strong{color:var(--gold);}
+
+  footer{
+    padding:34px 44px 60px; max-width:var(--maxw); margin:0 auto;
+    color:var(--ink-faint); font-size:.8rem; display:flex; align-items:center; gap:10px;
+  }
+  footer svg{width:18px; height:18px; opacity:.6;}
+
+  .checklist{list-style:none; padding:0; margin-top:16px;}
+  .checklist li{
+    display:flex; gap:10px; align-items:flex-start; padding:7px 0; font-size:.9rem; color:var(--ink-dim);
+    border-bottom:1px dashed var(--line);
+  }
+  .checklist li:last-child{border-bottom:none;}
+  .checklist .box{flex:0 0 15px; width:15px; height:15px; border:1px solid var(--gold-dim); border-radius:2px; margin-top:2px;}
+
+  @media (max-width:900px){
+    .shell{flex-direction:column;}
+    nav.sidebar{position:relative; width:100%; height:auto; flex:none;}
+    .grid-2, .grid-3, .pay-grid, .dodont{grid-template-columns:1fr;}
+    .hero, section, .topbar, footer{padding-left:22px; padding-right:22px;}
+    .seal-divider{margin-left:22px; margin-right:22px;}
+    .hero h1{font-size:2.1rem;}
+  }
+
+  .calc-row{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:10px 0; border-bottom:1px solid var(--line);}
+  .calc-row label{color:var(--ink); font-size:.92rem;}
+  .calc-row input{width:130px; background:var(--void-card); border:1px solid var(--gold-dim); color:var(--gold-soft); font-family:'DM Sans',sans-serif; font-size:1rem; padding:8px 10px; border-radius:4px; text-align:right;}
+  .calc-row input:focus{outline:none; border-color:var(--gold);}
+  @media (max-width:700px){
+    table{display:block; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+    td.label{white-space:normal;}
+    .calc-row input{width:100px;}
+  }
+  .pend{display:inline-block; font-size:.62rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:2px 8px; border-radius:2px; color:#D9B26A; border:1px dashed var(--gold-dim); margin-left:8px; vertical-align:middle; font-family:'Cinzel',serif;}
+  .calc-sep{margin:22px 0 4px; font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-dim);}
+  details.acc .acc-body ul{margin:.5em 0; padding-left:18px;}
+  details.acc .acc-body li{margin-bottom:6px;}
+  .pitch-frame{margin-top:18px; border:1px solid var(--gold-dim); border-radius:var(--radius); overflow:hidden; background:#000;}
+  .pitch-frame iframe{display:block; width:100%; height:760px; border:0;}
+  button.pitch-open{background:var(--gold); color:#060606; border:none; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; padding:12px 20px; border-radius:4px; cursor:pointer;}
+  button.pitch-open:hover{background:var(--gold-soft);}
+  @media (max-width:700px){ .pitch-frame iframe{height:600px;} }
+  .pay-card span.link{display:block; font-size:.72rem; color:var(--ink-faint); background:#000; padding:8px 10px; border-radius:4px; border:1px dashed var(--line);}
+
+  /* Texto justificado sin distorsión: sin guiones, sin estirar líneas cortas */
+  p, li, .say, .callout, .card p, .phase-body p, .acc-body p, tbody td, .hero .lede, .subnote{
+    text-align:justify; text-justify:inter-word; hyphens:none; -webkit-hyphens:none;
+    text-align-last:left;
+  }
+  td.label, .amount, .plan, .pill, .section-tag, h1, h2, h3, h4, .checklist li, .topbar, .brand-client, .brand-tagline, nav.sidebar a, .pay-card .subnote, .hero .promise{
+    text-align:left;
+  }
+
+  /* ===== Diseño web Closer Search ===== */
+  body{padding-top:76px;}
+  header.site{position:fixed; top:0; left:0; right:0; z-index:100; background:rgba(6,6,6,.92); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
+  .site-inner{max-width:1180px; margin:0 auto; padding:0 28px; height:76px; display:flex; align-items:center; justify-content:space-between; gap:20px;}
+  .logo{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .logo svg{width:38px; height:38px; flex:0 0 auto;}
+  .logo-text{display:flex; flex-direction:column; line-height:1.15;}
+  .logo .brand-name{font-family:'Cinzel',serif; font-weight:600; font-size:1.02rem; color:#fff; letter-spacing:.08em;}
+  .logo .brand-name .search{color:var(--gold);}
+  .logo-sub{font-family:'Cormorant Garamond',serif; font-style:italic; font-size:.86rem; color:var(--ink-faint);}
+  .site-nav{display:flex; align-items:center; gap:6px;}
+  .site-nav > a, .dd-btn{color:var(--ink-dim); text-decoration:none; font-family:'DM Sans',sans-serif; font-size:.9rem; font-weight:500; padding:10px 14px; background:none; border:none; cursor:pointer; border-radius:4px;}
+  .site-nav > a:hover, .dd-btn:hover, .dd:focus-within .dd-btn{color:var(--gold-soft);}
+  .caret{font-size:.7rem; opacity:.7;}
+  .dd{position:relative;}
+  .dd-menu{position:absolute; top:100%; left:0; min-width:270px; background:var(--void-soft); border:1px solid var(--line); border-top:2px solid var(--gold); border-radius:0 0 6px 6px; padding:8px 0; display:none; box-shadow:0 18px 40px rgba(0,0,0,.5);}
+  .dd:hover .dd-menu, .dd:focus-within .dd-menu{display:block;}
+  .dd-menu a{display:block; padding:9px 18px; color:var(--ink-dim); text-decoration:none; font-size:.88rem;}
+  .dd-menu a:hover{color:var(--gold-soft); background:var(--gold-glow, rgba(201,168,76,.08));}
+  .site-nav > a.nav-cta{background:var(--gold); color:#060606; font-weight:600; margin-left:8px; padding:11px 20px;}
+  .site-nav > a.nav-cta:hover{background:var(--gold-soft); color:#060606;}
+  .menu-toggle{display:none; background:none; border:1px solid var(--line); border-radius:4px; width:44px; height:44px; cursor:pointer; flex-direction:column; justify-content:center; align-items:center; gap:5px;}
+  .menu-toggle span{display:block; width:20px; height:2px; background:var(--gold);}
+  main{max-width:none;}
+  section{scroll-margin-top:90px;}
+  .web-hero{padding:96px max(28px, calc((100% - 1124px) / 2)) 70px; max-width:none; margin:0; border-bottom:1px solid var(--line);
+    background:radial-gradient(ellipse at 85% 0%, rgba(201,168,76,.13), transparent 55%), radial-gradient(ellipse at 0% 100%, rgba(201,168,76,.05), transparent 50%);}
+  .web-hero h1{font-size:3.6rem; line-height:1.08; max-width:900px; letter-spacing:-.01em;}
+  .web-hero h1 em{font-style:italic; color:var(--gold);}
+  .web-hero .lede{max-width:720px; font-size:1.12rem;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-top:30px;}
+  .btn-primary, .btn-secondary{display:inline-block; text-decoration:none; font-family:'DM Sans',sans-serif; font-weight:600; font-size:.95rem; padding:15px 26px; border-radius:4px; transition:.15s;}
+  .btn-primary{background:var(--gold); color:#060606;}
+  .btn-primary:hover{background:var(--gold-soft);}
+  .btn-secondary{border:1px solid var(--gold-dim); color:var(--gold-soft);}
+  .btn-secondary:hover{border-color:var(--gold); color:var(--gold);}
+  .hero-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; margin-top:46px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; max-width:900px;}
+  .hero-stats > div{background:var(--void-soft); padding:20px 18px;}
+  .hero-stats .n{display:block; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:2rem; color:var(--gold); line-height:1;}
+  .hero-stats .l{display:block; font-size:.78rem; color:var(--ink-dim); margin-top:8px; line-height:1.35;}
+  .hero-meta{margin-top:26px; font-size:.8rem; color:var(--ink-faint); display:flex; flex-wrap:wrap; gap:8px;}
+  .hero-meta strong{color:var(--gold); font-weight:600;}
+  .web-hero .promise{max-width:900px;}
+  .site-footer{max-width:none; margin-top:40px; padding:56px 28px 30px; background:var(--void-soft); border-top:1px solid var(--line); display:block; text-align:left;}
+  .ft-grid{max-width:1180px; margin:0 auto; display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:34px;}
+  .ft-grid h5{font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin:0 0 12px;}
+  .ft-grid a, .ft-grid span{display:block; color:var(--ink-dim); text-decoration:none; font-size:.88rem; margin-bottom:8px;}
+  .ft-grid a:hover{color:var(--gold-soft);}
+  .ft-brand p{font-size:.88rem; color:var(--ink-faint); margin-top:14px; max-width:300px; text-align:left;}
+  .ft-brand .logo span{display:inline; margin:0;}
+  .ft-brand .logo .logo-text{display:flex;}
+  .ft-bottom{max-width:1180px; margin:34px auto 0; padding-top:20px; border-top:1px solid var(--line); font-size:.78rem; color:var(--ink-faint);}
+  .site-footer svg{width:38px; height:38px; opacity:1;}
+  @media (max-width:980px){
+    .menu-toggle{display:flex;}
+    header.site{backdrop-filter:none; -webkit-backdrop-filter:none; background:var(--void);}
+    .site-nav{display:none; position:fixed; top:76px; left:0; right:0; height:calc(100vh - 76px); background:var(--void); flex-direction:column; align-items:stretch; gap:0; padding:12px 22px 40px; overflow-y:auto; border-top:1px solid var(--line);}
+    body.menu-open .site-nav{display:flex;}
+    .site-nav > a, .dd-btn{padding:14px 4px; font-size:1rem; text-align:left; border-bottom:1px solid var(--line); border-radius:0;}
+    .dd-btn{width:100%;}
+    .dd-menu{display:block; position:static; border:none; box-shadow:none; background:none; padding:0 0 8px 12px; min-width:0;}
+    .dd-menu a{padding:10px 4px;}
+    .site-nav > a.nav-cta{margin:18px 0 0; text-align:center; border-bottom:none;}
+    .web-hero{padding:56px 22px 46px;}
+    .site-inner{padding:0 18px;}
+    .web-hero h1{font-size:2.3rem;}
+    .hero-stats{grid-template-columns:1fr 1fr;}
+    .ft-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:520px){
+    .web-hero h1{font-size:2rem;}
+    .logo-sub{display:none;}
+    .ft-grid{grid-template-columns:1fr;}
+    .btn-primary,.btn-secondary{width:100%; text-align:center;}
+  }
+
+  .calc-sel{max-width:60%;background:var(--void-card);border:1px solid var(--gold-dim);color:var(--gold-soft);font-family:'DM Sans',sans-serif;font-size:.92rem;padding:8px 10px;border-radius:4px}
+  .calc-row input{width:150px}
+  details.acc summary .sum-meta{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--ink-dim);font-size:.85rem;margin-left:auto;margin-right:14px;white-space:nowrap}
+  details.acc summary{gap:10px}
+  .pill-a{background:var(--gold);color:#060606;border-color:var(--gold)}
+  .pill-b{background:rgba(201,168,76,.1);color:var(--gold)}
+  .pill-c{background:transparent;color:var(--ink-faint);border-color:var(--line)}
+  td .pill{margin:0}
+  td.label.wrap{white-space:normal}
+  td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+  details.acc table td.label{width:30%}
+  details.acc table{margin-top:4px}
+  .checklist li span, .pay-card .subnote, .hero .promise, .promise, .ft-brand p, .box li, .card li{text-align:justify; text-justify:inter-word; hyphens:none; -webkit-hyphens:none; text-align-last:left}
+  @media (max-width:700px){ .calc-row{flex-wrap:wrap} .calc-sel{max-width:100%;width:100%} details.acc summary .sum-meta{display:none} }
+
+
+
+  .card ul{margin:8px 0 0;padding-left:18px} .card ul li{margin-bottom:6px}
+  .checklist li{display:flex;gap:12px;align-items:flex-start}
+  .checklist li span:last-child{text-align:justify;text-align-last:left}
+  .portal{align-items:stretch} .portal-card{display:flex;flex-direction:column;padding:30px}
+  .portal-card h2{margin-top:6px} .portal-card ul{margin:10px 0 24px;padding-left:18px;flex:1} .portal-card li{margin-bottom:8px}
+  .portal-card .btn-primary{align-self:flex-start} .portal-wide{margin-top:16px}
+  @media (max-width:700px){ .portal-card .btn-primary{align-self:stretch} }
+
+</style>
+<style id="cs-fix">
+p,li,td,th,.say,.callout,.card p,.card li,.phase-body p,.acc-body p,.hero .lede,.subnote,.box li,.checklist li span,.pay-card .subnote,.promise,.hero .promise,.ft-brand p,.a-note,.a-risk p{text-align:left!important;text-align-last:auto!important;word-spacing:normal!important;hyphens:none!important;-webkit-hyphens:none!important}
+.site-nav a,.dd-btn{white-space:nowrap}
+.dd-menu{max-height:70vh;overflow:auto}
+.pill{font-size:11.5px}.pend{font-size:11.5px}
+.phase-body h4 a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,168,76,.5)}
+@media (max-width:900px){#cs-home{display:none!important}}
+@media (max-width:700px){
+ table.tcards thead{display:none}
+ table.tcards,table.tcards tbody,table.tcards tr,table.tcards td{display:block;width:100%!important}
+ table.tcards tr{border:1px solid #2a2620;border-radius:8px;margin:0 0 10px;padding:8px 12px}
+ table.tcards td{border:0!important;padding:4px 0!important}
+ table.tcards td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#C9A84C;margin-bottom:2px}
+ table.tcards td:first-child::before{display:none}
+ table.tcards td:first-child{font-weight:600;color:#fff}
+}
+</style>
+<style id="pf-css">
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px}
+.pf{background:var(--void-card);border:1px solid var(--line);border-top:2px solid var(--gold);border-radius:var(--radius);padding:22px 22px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.pf-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.pf h3{font-size:1.6rem;margin:0;color:#fff}
+.pf-rol{font-size:.8rem;color:var(--gold-soft);letter-spacing:.02em}
+.pf-score{font-family:'Cinzel',serif;color:var(--gold);text-align:right;white-space:nowrap}
+.pf-score b{font-size:1.7rem;font-weight:600}.pf-score span{font-size:.8rem;color:var(--gold-dim)}
+.pf-meta{display:flex;flex-wrap:wrap;gap:6px}
+.pf-meta span{font-size:.74rem;border:1px solid var(--line);border-radius:20px;padding:3px 10px;color:var(--ink-dim)}
+.pf p{margin:0;font-size:.92rem;color:var(--ink-dim)}
+.pf ul{margin:0;padding-left:18px;font-size:.88rem}.pf li{margin:2px 0}
+.pf-falta{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-faint)}
+.pf-falta span{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dim);margin-right:6px}
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:18px}
+.crit div{border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:.88rem;color:var(--ink-dim)}
+.crit b{display:block;color:var(--gold-soft);font-weight:600;margin-bottom:4px}
+</style>
+</head>
+<body>
+<header class="site" id="siteHeader"><div class="site-inner"><a class="logo" href="#top"><svg viewBox="0 0 100 100" fill="none"><polygon points="50,4 90,26 90,74 50,96 10,74 10,26" stroke="#C9A84C" stroke-width="3" fill="#060606"/><polygon points="50,16 79,32 79,68 50,84 21,68 21,32" stroke="#8E763A" stroke-width="1.2" fill="none"/><path d="M33 50 L45 62 L69 36" stroke="#C9A84C" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text"><span class="brand-name">CLOSER<span class="search"> SEARCH</span></span><span class="logo-sub">Selección de talento de cierre</span></span></a><button class="menu-toggle" type="button" aria-label="Abrir el menú" id="mt"><span></span><span></span><span></span></button><nav class="site-nav" id="sn"><a href="https://dmartinezvhune-create.github.io/aedia-ec27/index.html">Inicio</a><div class="dd"><button class="dd-btn" type="button">Aprender <span class="caret">▾</span></button><div class="dd-menu"><a href="https://dmartinezvhune-create.github.io/aedia-ec27/briefing-aedia.html">1 · Briefing</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/onboarding-closers-aedia.html">2 · Onboarding</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html">3 · Informe operativo</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/playbook-aedia.html">4 · Playbook</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/plan-cierre-aedia.html">5 · Plan de cierre</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/temarios-aedia.html">6 · Temarios</a></div></div><div class="dd"><button class="dd-btn" type="button">Consultar <span class="caret">▾</span></button><div class="dd-menu"><a href="https://dmartinezvhune-create.github.io/aedia-ec27/index.html#dudas">Dudas rápidas</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/plan-cierre-aedia.html#rescate">Rescate de la cartera</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/plan-cierre-aedia.html#decide">Hablar con RR. HH.</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/vocabulario-aedia.html">Vocabulario</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html#oferta">Programas y precios</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html#fundae">FUNDAE</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html#pagos">Pagos y matrícula</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html#kpis">Etapas del CRM</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html#objeciones">Objeciones</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/briefing-aedia.html#escalado">A quién acudir</a></div></div><a class="nav-cta" href="https://dmartinezvhune-create.github.io/aedia-ec27/guia-llamada-aedia.html">Guía de llamada</a></nav></div></header>
+<main id="top">
+<div class="hero web-hero">
+  <div class="eyebrow"><svg viewBox="0 0 100 100" fill="none" width="16" height="16"><polygon points="50,4 90,26 90,74 50,96 10,74 10,26" stroke="#C9A84C" stroke-width="6" fill="none"/></svg>AEDIA · Selección de talento</div>
+  <h1>Los mejores perfiles para el equipo de cierre de AEDIA. <em>Todos con 8 o más.</em></h1>
+  <p class="lede">12 perfiles de nuestra base de talento con una coincidencia de 8 o más sobre 10 con el proyecto. Todos viven en España y pueden trabajar en turno de mañana o de tarde.</p>
+  <div class="hero-meta"><span><strong>Selección</strong> de Closer Search</span><span class="dot">·</span><span>Confidencial</span><span class="dot">·</span><span>Actualizado el 12/12/2026</span></div>
+</div>
+<section id="criterios">
+  <div class="section-tag">Cómo hemos elegido</div>
+  <h2>Qué pide el proyecto</h2>
+  <div class="crit">
+    <div><b>Residencia en España</b>Leads y empresas de España, con crédito FUNDAE.</div>
+    <div><b>Venta a empresas</b>El 90 % de las ventas es formación bonificada para empresas.</div>
+    <div><b>Lead inbound y velocidad</b>Unos 500 leads al mes y primer contacto en menos de 30 minutos.</div>
+    <div><b>Formación o IA</b>Conocer la venta de formación o el mundo de la IA y el software.</div>
+    <div><b>Cierre real</b>Cifras de cierre o de cita propias, por teléfono o videollamada.</div>
+    <div><b>Turno y modelo</b>Mañana o tarde, a comisión, como autónomo o con intención de darse de alta.</div>
+  </div>
+</section>
+<section id="perfiles">
+  <div class="section-tag">Selección</div>
+  <h2>Perfiles, de más a menos coincidencia</h2>
+  <p>La nota mide la coincidencia con AEDIA, no el nivel general del perfil. «A validar» es lo que confirmaremos en la entrevista.</p>
+  <div class="pf-grid">
+<article class="pf"><div class="pf-top"><div><h3>José</h3><div class="pf-rol">Closer senior · formación</div></div><div class="pf-score"><b>9.5</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Todo el día</span><span>España</span></div>
+<p>Más de 15 años vendiendo formación (posgrados, MBA y FP) a personas y empresas que piden información. Es justo el lead de AEDIA, que llega pidiendo detalles de un programa.</p><ul><li>Venta consultiva de formación con lead inbound</li><li>Perfil senior, entra ya</li><li>Autónomo</li></ul>
+<div class="pf-falta"><span>A validar</span> Cifras de conversión</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Israel</h3><div class="pf-rol">Setter y closer · formación y servicios digitales</div></div><div class="pf-score"><b>9</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Mañanas</span><span>Canarias (1 h menos)</span></div>
+<p>Prospecta y cierra formación y servicios digitales para pymes con tickets de hasta 5.000 €. Conoce la digitalización de empresas y habla el idioma del gerente que decide.</p><ul><li>Venta de formación a pymes</li><li>Digitalización de empresas</li><li>Llamada en frío y cierre</li></ul>
+<div class="pf-falta"><span>A validar</span> Tasa de cierre y alta de autónomo</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Ismael</h3><div class="pf-rol">Closer · tecnología, SaaS e IA</div></div><div class="pf-score"><b>8.5</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Todo el día (L–V 9–18 h)</span><span>Andalucía</span></div>
+<p>Closer con experiencia en tecnología, SaaS e IA y una conversión muy alta sobre leads que llegan del embudo. Le resulta natural explicar qué hace la IA en una empresa.</p><ul><li>Vertical IA y tecnología</li><li>Cierre alto sobre lead inbound</li><li>Inglés profesional</li></ul>
+<div class="pf-falta"><span>A validar</span> Roleplay de cierre</div></article>
+<article class="pf"><div class="pf-top"><div><h3>María</h3><div class="pf-rol">Closer y setter · formación de alto valor</div></div><div class="pf-score"><b>8.5</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Por confirmar (remoto, entra ya)</span><span>La Rioja</span></div>
+<p>Este otoño cerró 15 ventas de 33 llamadas efectivas (45 %) en programas de 2.150 a 2.650 €. Antes hizo setting en una escuela de negocios: cualificación, agenda y reactivación de alumnos.</p><ul><li>Cierre medido y reciente</li><li>Experiencia en escuela de formación</li><li>Reactivación de bases (útil para el rescate de la cartera)</li><li>Autónoma</li></ul>
+<div class="pf-falta"><span>A validar</span> Franja horaria</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Arantza</h3><div class="pf-rol">Closer senior · B2B</div></div><div class="pf-score"><b>8.5</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Tardes (M–V 15–20 h)</span><span>Navarra</span></div>
+<p>Jefa de ventas B2B en entornos tecnológicos e industriales, con operaciones negociadas y cerradas por ella misma. También ha cerrado en una campaña de formación digital.</p><ul><li>Habla con directivos y RR. HH.</li><li>Cierre B2B real</li><li>Inglés C1</li></ul>
+<div class="pf-falta"><span>A validar</span> Alta de autónoma</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Chus</h3><div class="pf-rol">Closer · formación</div></div><div class="pf-score"><b>8.5</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Mañanas y tardes</span><span>Castilla y León</span></div>
+<p>Closer de formación con un historial de cierre muy alto y con datos de su panel. Trabaja una agenda llena sin perder seguimiento, algo clave con unos 500 leads al mes.</p><ul><li>Cierre alto y demostrado</li><li>Volumen de llamadas</li><li>Mañana y tarde</li><li>Autónoma</li></ul>
+<div class="pf-falta"><span>A validar</span> Roleplay en directo</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Manel</h3><div class="pf-rol">Closer · programas de alto valor</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Hasta 8 h al día (L–V)</span><span>España</span></div>
+<p>Cierra programas de alto valor por videollamada (35 % de cierre, 53 cierres). Analiza dónde se frena la decisión, que en AEDIA suele estar en quien firma la encomienda.</p><ul><li>Cierre medido</li><li>Detecta el bloqueo de la decisión</li><li>Jornada amplia</li></ul>
+<div class="pf-falta"><span>A validar</span> Venta a empresas y alta de autónomo</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Inés</h3><div class="pf-rol">Setter y closer · formación en IA</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Mañanas y fines de semana</span><span>La Rioja</span></div>
+<p>Ha hecho setting en cinco lanzamientos de una escuela de formación en IA y marketing, con unos 300 leads por lanzamiento. Ya conoce el producto de formación en IA.</p><ul><li>Formación en IA</li><li>Volumen de leads</li><li>Buen feedback del cliente</li></ul>
+<div class="pf-falta"><span>A validar</span> Roleplay de cierre</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Jorge</h3><div class="pf-rol">Ventas B2B · SaaS</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Por confirmar</span><span>Comunidad Valenciana</span></div>
+<p>Más de 10 años en ventas B2B y más de 8 en SaaS, con automatización e IA. Le encaja la venta a empresas de la formación bonificada.</p><ul><li>B2B y SaaS</li><li>Automatización e IA</li><li>Perfil senior</li></ul>
+<div class="pf-falta"><span>A validar</span> Cifras y horario</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Alejandro</h3><div class="pf-rol">SDR y ventas B2B · SaaS</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Mañana, tarde o jornada continua</span><span>Comunidad Valenciana</span></div>
+<p>Más de 8 años de SDR y venta B2B (SaaS, telecomunicaciones y banca). Ha gestionado entre 250 y 350 leads a la semana y unas 35 demos al mes. Muy rápido en el primer contacto.</p><ul><li>Mucho volumen y velocidad</li><li>Venta a empresas</li><li>Disponible ya</li></ul>
+<div class="pf-falta"><span>A validar</span> Cierre propio y alta de autónomo</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Fernanda</h3><div class="pf-rol">Setter B2B · digitalización de pymes</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Mañanas (9–14 h), desde el 2 de enero</span><span>Cataluña</span></div>
+<p>Desde 2023 hace setting B2B con gerentes de pymes sobre digitalización, con CRM e IA. Tiene un 70 % de asistencia y un 50 % de leads cualificados, y un máster en comercio electrónico.</p><ul><li>Habla con gerentes de pymes</li><li>CRM e IA</li><li>Asistencia alta a las citas</li></ul>
+<div class="pf-falta"><span>A validar</span> Paso de setter a cierre y alta de autónoma</div></article>
+<article class="pf"><div class="pf-top"><div><h3>Giancarlo</h3><div class="pf-rol">SDR B2B · SaaS e IA</div></div><div class="pf-score"><b>8</b><span>/10</span></div></div>
+<div class="pf-meta"><span>Por confirmar</span><span>Cataluña</span></div>
+<p>Casi 3 años de SDR B2B en una empresa de IA (teléfono, email y LinkedIn). Hace unas 40 llamadas al día y unas 10 oportunidades cualificadas al mes.</p><ul><li>Venta de IA a empresas</li><li>Prospección multicanal</li><li>Disciplina de volumen</li></ul>
+<div class="pf-falta"><span>A validar</span> Horario compatible y experiencia de cierre</div></article>
+  </div>
+</section>
+<section id="siguiente">
+  <div class="section-tag">Siguiente paso</div>
+  <h2>Cómo seguimos</h2>
+  <p>Closer Search entrevista a los perfiles elegidos, valida lo que queda pendiente con un roleplay de una llamada de AEDIA y presenta los finalistas para cada turno.</p>
+</section>
+
+<footer class="site-footer"><div class="ft-grid"><div class="ft-brand"><a class="logo" href="#top"><svg viewBox="0 0 100 100" fill="none"><polygon points="50,4 90,26 90,74 50,96 10,74 10,26" stroke="#C9A84C" stroke-width="3" fill="#060606"/><polygon points="50,16 79,32 79,68 50,84 21,68 21,32" stroke="#8E763A" stroke-width="1.2" fill="none"/><path d="M33 50 L45 62 L69 36" stroke="#C9A84C" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="logo-text"><span class="brand-name">CLOSER<span class="search"> SEARCH</span></span><span class="logo-sub">Selección de talento de cierre</span></span></a><p>Seleccionamos, formamos y dirigimos equipos de cierre para empresas de formación y productos digitales.</p></div>
+<div><h5>Material del equipo</h5><a href="https://dmartinezvhune-create.github.io/aedia-ec27/index.html">Portada</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/briefing-aedia.html">Briefing</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/onboarding-closers-aedia.html">Onboarding</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/informe-operativo-aedia.html">Informe operativo</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/playbook-aedia.html">Playbook</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/plan-cierre-aedia.html">Plan de cierre</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/temarios-aedia.html">Temarios</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/vocabulario-aedia.html">Vocabulario</a><a href="https://dmartinezvhune-create.github.io/aedia-ec27/guia-llamada-aedia.html">Guía de llamada</a></div>
+<div><h5>AEDIA</h5><a href="https://aedia.es" target="_blank" rel="noopener">aedia.es</a><a href="https://aedia.es/cursos" target="_blank" rel="noopener">Catálogo</a></div>
+<div><h5>Closer Search</h5><span>Closer Search Consulting S.L.</span><span>Barcelona</span><a href="https://www.closersearch.com" target="_blank" rel="noopener">www.closersearch.com</a></div></div>
+<div class="ft-bottom">Uso interno del equipo de cierre · Confidencial · 12 de diciembre de 2026 · © 2026 Closer Search</div></footer>
+</main>
+<script>(function(){var m=document.getElementById('mt'),n=document.getElementById('sn');if(m)m.addEventListener('click',function(){document.body.classList.toggle('menu-open')});if(n)n.addEventListener('click',function(e){if(e.target.closest('a'))document.body.classList.remove('menu-open')});})();</script>
+<script>(function(){document.querySelectorAll('table').forEach(function(t){var th=t.querySelectorAll('thead th');if(th.length<3)return;t.classList.add('tcards');var L=[].map.call(th,function(x){return x.textContent.trim()});t.querySelectorAll('tbody tr').forEach(function(r){[].forEach.call(r.children,function(c,i){if(L[i])c.setAttribute('data-label',L[i])})})});})();</script>
+</body>
+</html>
